@@ -105,6 +105,6 @@
 ![](https://github.com/KranthiKumarGangineni/ASE-ICP1/blob/master/Source/MergePullRequest.PNG)
 
 
-Wiki Link:
+Wiki Link: https://github.com/KranthiKumarGangineni/ASE-ICP1/wiki/ASE-ICP-1-WIKI-Page
 
 Github Link: https://github.com/KranthiKumarGangineni/ASE-ICP1
