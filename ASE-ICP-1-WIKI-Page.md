@@ -104,6 +104,10 @@
 
 ![](https://github.com/KranthiKumarGangineni/ASE-ICP1/blob/master/Source/MergePullRequest.PNG)
 
+**26) Once merge is done and branches are in Sync, we can delete the old branch if we want, we can restore the branch even if we delete also**
+
+![](https://github.com/KranthiKumarGangineni/ASE-ICP1/blob/master/Source/DeleteOldBranch.PNG)
+
 
 Wiki Link: https://github.com/KranthiKumarGangineni/ASE-ICP1/wiki/ASE-ICP-1-WIKI-Page
 
