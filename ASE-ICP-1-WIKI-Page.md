@@ -1,4 +1,4 @@
-Welcome to the ASE-ICP1 wiki!
+                           ### Welcome to the ASE-ICP1 wiki!
 
 **1) Creating a Repo in GitHub**
 
@@ -36,75 +36,75 @@ Welcome to the ASE-ICP1 wiki!
 
 ![](https://github.com/KranthiKumarGangineni/ASE-ICP1/blob/master/Source/FileUpdatedInRepo.PNG)
 
-**9) Used Gitshell using below commands to Clone the repo,Creating a branch, Checking out a new branch, Deleting a branch, Pushing the changes. **
+**9) Used Gitshell using below commands to Clone the repo,Creating a branch, Checking out a new branch, Deleting a branch, Pushing the changes.**
 
 ![](https://github.com/KranthiKumarGangineni/ASE-ICP1/blob/master/Source/GitShellCommands.PNG)
 
-**10) Once push is done using Git Shell command the branch will be moved to GitHub repo **
+**10) Once push is done using Git Shell command the branch will be moved to GitHub repo**
 
 ![](https://github.com/KranthiKumarGangineni/ASE-ICP1/blob/master/Source/NewBranches.PNG)
 
-**11) Zenhub tool to GitHub **
+**11) Zenhub tool to GitHub**
 
 ![](https://github.com/KranthiKumarGangineni/ASE-ICP1/blob/master/Source/Zenhub.png)
 
-**12) Adding MileStone in GitHub and assigning Issues to that Milestone **
+**12) Adding MileStone in GitHub and assigning Issues to that Milestone**
 
 ![](https://github.com/KranthiKumarGangineni/ASE-ICP1/blob/master/Source/NewMilestone.PNG)
 
-**13) Created 3 Issues to exisiting Milestone **
+**13) Created 3 Issues to exisiting Milestone**
 
 ![](https://github.com/KranthiKumarGangineni/ASE-ICP1/blob/master/Source/IssuesForMilestone.PNG)
 
-**14) Moving an Issue to DONE status **
+**14) Moving an Issue to DONE status**
 
 ![](https://github.com/KranthiKumarGangineni/ASE-ICP1/blob/master/Source/MovedIssue.PNG)
 
-**15) BurnDown chart of the MileStone once the Start date is added and Issues are set to that Milestone **
+**15) BurnDown chart of the MileStone once the Start date is added and Issues are set to that Milestone**
 
 ![](https://github.com/KranthiKumarGangineni/ASE-ICP1/blob/master/Source/BurnDownChart.PNG)
 
-**16)Some sample template for Creately app **
+**16)Some sample template for Creately app**
 
 ![](https://github.com/KranthiKumarGangineni/ASE-ICP1/blob/master/Source/Creately.PNG)
 
-**17) WebStorm using Jet Brains is installed using Students mail Id and a sample Html file is created **
+**17) WebStorm using Jet Brains is installed using Students mail Id and a sample Html file is created**
 
 ![](https://github.com/KranthiKumarGangineni/ASE-ICP1/blob/master/Source/WebStormHtml.PNG)
 
-**18) It will look like below once we run the Html in browser **
+**18) It will look like below once we run the Html in browser**
 
 ![](https://github.com/KranthiKumarGangineni/ASE-ICP1/blob/master/Source/WebStorm.PNG)
 
-**19) Android Studio is installed and a small Hello World UI as below **
+**19) Android Studio is installed and a small Hello World UI as below**
 
 ![](https://github.com/KranthiKumarGangineni/ASE-ICP1/blob/master/Source/AndroidStudio.PNG)
 
-**20) Brackets is installed along with the Required Extensions **
+**20) Brackets is installed along with the Required Extensions**
 
 ![](https://github.com/KranthiKumarGangineni/ASE-ICP1/blob/master/Source/Brackets.PNG)
 
-**21) NodeJs, NPM, Ionic are installed, below shows the respective versions of each **
+**21) NodeJs, NPM, Ionic are installed, below shows the respective versions of each**
 
 ![](https://github.com/KranthiKumarGangineni/ASE-ICP1/blob/master/Source/NodeNPMIonicInstallation.PNG)
 
-**22) Modified the branch from "master" to "branch1" and adding the Images which are added in Source Folder and the GitHub desktop will look like below **
+**22) Modified the branch from "master" to "branch1" and adding the Images which are added in Source Folder and the GitHub desktop will look like below**
 
 ![](https://github.com/KranthiKumarGangineni/ASE-ICP1/blob/master/Source/CommitingImages.PNG)
 
-**23) And the repo (branch1) will be updated once commit and push to origin are done **
+**23) And the repo (branch1) will be updated once commit and push to origin are done**
 
 ![](https://github.com/KranthiKumarGangineni/ASE-ICP1/blob/master/Source/SourceFolderWithImages.PNG)
 
-**24) Creating a Pull Request for moving the changes from "branch1" to "master" **
+**24) Creating a Pull Request for moving the changes from "branch1" to "master"**
 
 ![](https://github.com/KranthiKumarGangineni/ASE-ICP1/blob/master/Source/PullRequest.PNG)
 
-**25) We can verify the difference and once everything is fine without any conflicts, Pull Request can be merged which will make sure the "branch1" and "master" are in sync. **
+**25) We can verify the difference and once everything is fine without any conflicts, Pull Request can be merged which will make sure the "branch1" and "master" are in sync.**
 
 ![](https://github.com/KranthiKumarGangineni/ASE-ICP1/blob/master/Source/MergePullRequest.PNG)
 
 
 Wiki Link:
 
-Github Link: 
+Github Link: https://github.com/KranthiKumarGangineni/ASE-ICP1
