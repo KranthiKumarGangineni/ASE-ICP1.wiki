@@ -1,7 +1,10 @@
+                             ### Welcome to the ASE-ICP1 wiki!
+
 Name: Kranthi Kumar Gangineni
+Mail Id: kgh68@mail.umkc.edu
+Class Id: 6, Lab Id: 2-1
 Professor: Yugyung Lee
 
-                           ### Welcome to the ASE-ICP1 wiki!
 
 **1) Creating a Repo in GitHub**
 
@@ -113,6 +116,8 @@ Professor: Yugyung Lee
 
 
 Wiki Link: https://github.com/KranthiKumarGangineni/ASE-ICP1/wiki/ASE-ICP-1-WIKI-Page
+Technical Partner Wiki Link: https://github.com/Yuvesh95/CS5551-ASE-Part1/wiki
 
 Github Link: https://github.com/KranthiKumarGangineni/ASE-ICP1
+Technical Partner GitHub Link: https://github.com/Yuvesh95/CS5551-ASE-Part1
 
